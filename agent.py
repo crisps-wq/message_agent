@@ -112,6 +112,8 @@ class MessageAgent:
         self._memory = {}
         self._save_memory()
 
+    def str():
+        pass
     # ------------------------ Defaults ------------------------
     def _install_default_handlers(self) -> None:
         self.add_preprocessor(lambda m: m.strip())
